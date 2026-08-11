@@ -1,0 +1,7 @@
+IDLE   = "IDLE"
+MOVE   = "MOVE"
+ATTACK = "ATTACK"
+DEFEND = "DEFEND"
+DODGE  = "DODGE"
+JUMP   = "JUMP"
+DEAD   = "DEAD"

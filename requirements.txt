@@ -1,0 +1,8 @@
+pygame-ce
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+gymnasium
+torch
